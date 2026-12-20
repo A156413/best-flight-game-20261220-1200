@@ -1,7 +1,8 @@
 # ✉ Aurora Post — Night Mail Flight
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game--20261220--1200-8a2be2)](https://make.fun/bounty/best-flight-game-20261220-1200)
-[![prize](https://img.shields.io/badge/prize-%24100-f2c14e)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/A156413/best-flight-game-20261220-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/A156413/best-flight-game-20261220-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 An original flight game built for the make.fun **"Make the best flight game"**
 competition (`best-flight-game-20261220-1200`, $100).
