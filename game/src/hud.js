@@ -96,12 +96,12 @@ function drawHorizon(ctx, plane) {
   label(ctx, 'ATTITUDE', cx, cy + 72, 10, PALETTE.dim, 'center');
 }
 
-function drawGauge(ctx, x, y, w, title, frac, color, text) {
+function drawGauge(ctx, x, y, w, title, frac, color, text, danger = true) {
   label(ctx, title, x, y - 6, 11, PALETTE.dim);
   ctx.fillStyle = 'rgba(10,24,48,.85)';
   ctx.strokeStyle = PALETTE.panelEdge; ctx.lineWidth = 1.2;
   ctx.beginPath(); ctx.roundRect(x, y, w, 16, 7); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = frac < 0.22 ? PALETTE.rose : color;
+  ctx.fillStyle = danger && frac < 0.22 ? PALETTE.rose : color;
   if (frac > 0.01) {
     ctx.beginPath();
     ctx.roundRect(x + 2, y + 2, Math.max(8, (w - 4) * clamp(frac, 0, 1)), 12, 5);
@@ -176,7 +176,7 @@ export function drawHud(ctx, state) {
             PALETTE.brass, `${Math.round(p.fuel)}`);
   drawGauge(ctx, 264, 656, 210, 'HULL', p.hull / 100, PALETTE.mint, `${Math.round(p.hull)}%`);
   drawGauge(ctx, 264, 690, 210, 'THROTTLE', p.throttle, PALETTE.violet,
-            `${Math.round(p.throttle * 100)}%`);
+            `${Math.round(p.throttle * 100)}%`, false);
 
   // Vertical speed + wind readout, bottom-right.
   panel(ctx, 930, 612, 330, 92, 14);
